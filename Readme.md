@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/FORMAT-After_Action_Reports-1a0633?style=for-the-badge&labelColor=FF2A6D">
   <img src="https://img.shields.io/badge/SCALE-B.R.E.A.C.H.-1a0633?style=for-the-badge&labelColor=A479C4">
-  <img src="https://img.shields.io/badge/REVIEWS-2-1a0633?style=for-the-badge&labelColor=00F0FF">
+  <img src="https://img.shields.io/badge/REVIEWS-3-1a0633?style=for-the-badge&labelColor=00F0FF">
 </p>
 
 # Training Platform Reviews
@@ -56,12 +56,14 @@ There is no value-for-money dimension. Most of these platforms are sold to organ
 |---|---|---|:---:|
 | TryHackMe Live Breach | [First Impression](reviews/01-tryhackme-live-breach-first-impression.md) | Oct 2026 | **8.67** |
 | TryHackMe Live Breach | [Deep Dive](reviews/02-tryhackme-live-breach-deep-dive.md) | Nov 2026 | **7.44** |
+| Cyberbit Classic | [Retrospective](reviews/03-cyberbit-classic-retrospective.md) | Dec 2026 | **7.61** |
 
 More reviews coming soon.
 
 **Review types:**
 - **First Impression:** one session, what stood out and what got in the way.
 - **Deep Dive:** a closer look after more time on the platform, with more detail on specific features.
+- **Retrospective:** a look back after long-term use, usually at a platform that has since changed or been replaced.
 
 ## Repo Structure
 
